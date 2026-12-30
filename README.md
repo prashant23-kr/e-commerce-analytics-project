@@ -15,3 +15,7 @@ Use text for IDs and descriptions, integer for quantity, timestamp for invoice_d
 
 ## Interpretation
 Net line value sums quantity times unit price over all lines, including returns and adjustments; it is not audited revenue. Positive metrics use quantity > 0 and unit price > 0. Customer metrics exclude missing IDs. December 2011 is partial.
+
+
+
+
